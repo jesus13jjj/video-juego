@@ -1,0 +1,14 @@
+{
+  "cols": 6,
+  "rows": 6,
+  "source": [0, 5],
+  "goal": [5, 0],
+  "grid": [
+    [{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0}],
+    [{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0}],
+    [{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0}],
+    [{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0}],
+    [{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0}],
+    [{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0},{"type":"empty","rot":0}]
+  ]
+}

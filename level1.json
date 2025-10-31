@@ -1,0 +1,80 @@
+{
+  "cols": 10,
+  "rows": 6,
+  "source": [0, 2],
+  "goal": [9, 2],
+  "grid": [
+    [
+      {"type": "straight", "rot": 2},
+      {"type": "tee", "rot": 1},
+      {"type": "curve", "rot": 1},
+      {"type": "straight", "rot": 1},
+      {"type": "curve", "rot": 2},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0}
+    ],
+    [
+      {"type": "curve", "rot": 3},
+      {"type": "straight", "rot": 1},
+      {"type": "tee", "rot": 0},
+      {"type": "curve", "rot": 0},
+      {"type": "tee", "rot": 2},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0}
+    ],
+    [
+      {"type": "source", "rot": 0},
+      {"type": "straight", "rot": 1},
+      {"type": "straight", "rot": 1},
+      {"type": "straight", "rot": 1},
+      {"type": "straight", "rot": 1},
+      {"type": "straight", "rot": 1},
+      {"type": "straight", "rot": 1},
+      {"type": "straight", "rot": 1},
+      {"type": "straight", "rot": 1},
+      {"type": "goal", "rot": 0}
+    ],
+    [
+      {"type": "curve", "rot": 0},
+      {"type": "tee", "rot": 1},
+      {"type": "straight", "rot": 0},
+      {"type": "curve", "rot": 3},
+      {"type": "straight", "rot": 1},
+      {"type": "tee", "rot": 0},
+      {"type": "curve", "rot": 2},
+      {"type": "straight", "rot": 0},
+      {"type": "tee", "rot": 2},
+      {"type": "straight", "rot": 0}
+    ],
+    [
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "curve", "rot": 1},
+      {"type": "straight", "rot": 0},
+      {"type": "curve", "rot": 2},
+      {"type": "tee", "rot": 3},
+      {"type": "straight", "rot": 0},
+      {"type": "curve", "rot": 0},
+      {"type": "straight", "rot": 1},
+      {"type": "tee", "rot": 1}
+    ],
+    [
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0},
+      {"type": "empty", "rot": 0}
+    ]
+  ]
+}
